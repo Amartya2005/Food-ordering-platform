@@ -20,7 +20,7 @@ React (Vite)  ──REST──▶  Express API  ──▶  MySQL
 
 - Role checks live in middleware (`authMiddleware`, `roleMiddleware`, `menuOwnershipMiddleware`), so every route states who may call it.
 - Request validation, rate limiting (separate limits for auth, admin and order routes), Helmet, CORS and a global error handler.
-- Image uploads through Multer with Cloudinary.
+- Image uploads through Multer.
 
 ## Project layout
 
@@ -34,7 +34,7 @@ Frontend/   React + Vite client
 ```bash
 # API
 cd backend
-cp .env.example .env      # fill in MySQL, JWT and Cloudinary values
+cp .env.example .env      # fill in your MySQL and JWT values
 npm install
 npm run db:setup          # create tables and seed sample data
 npm run dev
